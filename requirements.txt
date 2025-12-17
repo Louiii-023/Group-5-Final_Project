@@ -1,0 +1,41 @@
+SYSTEM REQUIREMENTS (Functional)
+================================
+
+1. User Authentication
+   - Users must be able to Register for an account.
+   - Users must be able to Login firmly.
+   - Access to the dashboard and inventory must be restricted to logged-in users.
+
+2. Dashboard & Navigation
+   - Provide a main dashboard summary.
+   - Navigation bar to access Inventory, Suppliers, Transactions, and Analytics.
+   - Separate "Point of Sale" area on the dashboard for quick purchases.
+
+3. Inventory Management
+   - View list of all products (Name, Stock, Price).
+   - Add new products.
+   - Edit existing products.
+   - Delete products.
+   - Deduct stock automatically upon purchase.
+   - Warn or prevent purchase if stock is insufficient.
+
+4. Supplier Management
+   - Maintain a list of suppliers (Name, Contact, Phone).
+   - Link products to specific suppliers.
+   - Add new suppliers with their associated products.
+
+5. Transaction Recording
+   - Record every purchase with Date, Customer Name, Payment Method, and Total.
+   - Generate a digital receipt after purchase.
+   - Maintain a history of all transactions.
+
+6. Analytics & Reporting
+   - Display key metrics: Total Revenue, Total Orders, Products Sold.
+   - Show visualized data for sales trends.
+   - Identify low-stock items.
+   - Show payment method distribution.
+   - Export inventory data to CSV.
+
+7. System Performance
+   - Persistent data storage using SQLite.
+   - Error handling for invalid inputs.
